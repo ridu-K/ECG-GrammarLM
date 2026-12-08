@@ -1,0 +1,13 @@
+# ECG-GrammarLM — dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+wfdb>=4.1.0
+neurokit2>=0.2.7
+torch>=2.2.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+ollama>=0.3.0
+rouge-score>=0.1.2
+tqdm>=4.66.0
